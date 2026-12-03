@@ -64,7 +64,7 @@ Images, video and voice are on the way.
 <!-- latest:start -->
 ### Coming soon
 
-SINISTERO is in private beta. The first public release will be **v1.0.0**, and it will appear right here and under [Releases](https://github.com/AlZaabiXIV/sinistero-coco-releases/releases).
+SINISTERO will be available to download right here very soon. Follow the [website](https://alzaabixiv.github.io/sinistero-coco/) for the release.
 <!-- latest:end -->
 
 ## How to start
